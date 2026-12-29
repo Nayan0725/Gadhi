@@ -1,0 +1,490 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Pretty Girl 💗</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg,#ffe1ec,#f4dafa,#e7e1ff);
+    color: #874963;
+    overflow-x: hidden;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    z-index: 0;
+    pointer-events: none;
+    animation: float 7s linear forwards;
+}
+
+@keyframes float {
+    0% { transform: translateY(0) rotate(0); opacity: 0; }
+    20% { opacity: .8; }
+    100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 25px 15px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+.page.active {
+    display: flex;
+    animation: appear .7s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+    padding: 35px 23px;
+    background: rgba(255,255,255,.78);
+    border: 1px solid white;
+    border-radius: 30px;
+    box-shadow: 0 15px 45px #b66d922b;
+    backdrop-filter: blur(12px);
+}
+
+.emoji {
+    font-size: 50px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 46px;
+    color: #d45b89;
+    margin-bottom: 17px;
+}
+
+h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+    color: #d45b89;
+    margin: 15px 0;
+}
+
+p {
+    font-size: 14px;
+    line-height: 2;
+    margin: 9px 0;
+}
+
+.line {
+    height: 1px;
+    background: #efbfd2;
+    margin: 22px 0;
+}
+
+.highlight {
+    color: #d14f83;
+    font-weight: 600;
+}
+
+.btn {
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(120deg,#ed91b3,#c879b5);
+    color: white;
+    font-family: 'Poppins',sans-serif;
+    font-size: 14px;
+    padding: 13px 23px;
+    margin-top: 23px;
+    cursor: pointer;
+    box-shadow: 0 5px 16px #d58aac44;
+}
+
+.btn:active {
+    transform: scale(.96);
+}
+
+.page-number {
+    font-size: 11px;
+    margin-top: 25px;
+    color: #bd91a5;
+    letter-spacing: 2px;
+}
+
+.letter {
+    background: #fff3f7;
+    padding: 20px;
+    border-radius: 20px;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.final-love {
+    font-family: 'Dancing Script', cursive;
+    font-size: 48px;
+    color: #d34c85;
+    margin: 22px 0;
+}
+
+.big {
+    font-size: 48px;
+    margin: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<section class="page active" id="page1">
+<div class="card">
+
+    <div class="emoji">🧸💗</div>
+
+    <h1>Heyyy Pretty Girl!</h1>
+
+    <p>
+        Hellooo, my favourite person! 🥹
+    </p>
+
+    <p>
+        I've made a little something just for youuu.
+    </p>
+
+    <div class="line"></div>
+
+    <p>
+        So forget everything for a moment
+        and come with meee! 🌷
+    </p>
+
+    <p class="highlight">
+        A little surprise awaits youuu! 💌
+    </p>
+
+    <button class="btn" onclick="nextPage(2)">
+        Open ittt, babeee 💗
+    </button>
+
+    <div class="page-number">01 / 06</div>
+</div>
+</section>
+
+
+<!-- PAGE 2 -->
+
+<section class="page" id="page2">
+<div class="card">
+
+    <div class="emoji">🥺❤️‍🩹</div>
+
+    <h1>A Little Sorryyy!</h1>
+
+    <p>
+        First of all, I'm sorriieee!
+    </p>
+
+    <div class="line"></div>
+
+    <div class="letter">
+        Heyyy, my pretty girl! 💗
+
+        <br><br>
+
+        I know you're angry with meee.
+
+        <br><br>
+
+        But I never wanted to be the reason
+        behind that pretty little frown.
+
+        <br><br>
+
+        Please forgive my silly mistake
+        whenever you're readyyy. 🥺
+
+        <br><br>
+
+        Your smile is something I never
+        want to take for granted.
+    </div>
+
+    <p class="highlight">
+        Sending you unlimited virtual kisses! 💋
+    </p>
+
+    <button class="btn" onclick="nextPage(3)">
+        Nexttt, my girl 🌸
+    </button>
+
+    <div class="page-number">02 / 06</div>
+</div>
+</section>
+
+
+<!-- PAGE 3 -->
+
+<section class="page" id="page3">
+<div class="card">
+
+    <div class="emoji">🦋💕</div>
+
+    <h1>Do You Knowww?</h1>
+
+    <p>
+        You're my favourite notification! 💌
+    </p>
+
+    <p>
+        My favourite person to annoy! 🤭
+    </p>
+
+    <p>
+        My favourite reason to smile! 🥹
+    </p>
+
+    <p>
+        My favourite voice to listen to! 🎀
+    </p>
+
+    <div class="line"></div>
+
+    <h2>And you know what?</h2>
+
+    <p class="highlight">
+        You're my favourite part of every dayyy! ❤️
+    </p>
+
+    <button class="btn" onclick="nextPage(4)">
+        There's moreee! 💗
+    </button>
+
+    <div class="page-number">03 / 06</div>
+</div>
+</section>
+
+
+<!-- PAGE 4 -->
+
+<section class="page" id="page4">
+<div class="card">
+
+    <div class="emoji">🌙🌷</div>
+
+    <h1>Little Things About You!</h1>
+
+    <p>
+        Your smile? My weaknessss! 🥹
+    </p>
+
+    <p>
+        Your voice? My favourite melodyyy! 🎶
+    </p>
+
+    <p>
+        Your laugh? My favourite sounddd! 💗
+    </p>
+
+    <p>
+        Your texts? Instant happinessss! 💌
+    </p>
+
+    <p>
+        Your presence? Pure comforttt! 🧸
+    </p>
+
+    <div class="line"></div>
+
+    <h2>Basicallyyy...</h2>
+
+    <p class="highlight">
+        Every little thing about you is special to meee! ❤️
+    </p>
+
+    <button class="btn" onclick="nextPage(5)">
+        Almost thereee! 🦋
+    </button>
+
+    <div class="page-number">04 / 06</div>
+</div>
+</section>
+
+
+<!-- PAGE 5 -->
+
+<section class="page" id="page5">
+<div class="card">
+
+    <div class="emoji">💐🧸</div>
+
+    <h1>A Tiny Promise!</h1>
+
+    <p>
+        I can't promise to be perfect...
+    </p>
+
+    <p>
+        But I promise to keep learning! 💗
+    </p>
+
+    <div class="line"></div>
+
+    <p>To understand you betterrr! 🫶🏻</p>
+
+    <p>To respect your feelingsss! 🌷</p>
+
+    <p>To make you feel appreciateddd! 🥹</p>
+
+    <p>And to keep choosing honesty and kindness! ❤️</p>
+
+    <div class="line"></div>
+
+    <h2>One requesttt...</h2>
+
+    <p class="highlight">
+        Don't ever forget how special you areee!
+    </p>
+
+    <button class="btn" onclick="nextPage(6)">
+        Your final surpriseee 💌
+    </button>
+
+    <div class="page-number">05 / 06</div>
+</div>
+</section>
+
+
+<!-- PAGE 6 -->
+
+<section class="page" id="page6">
+<div class="card">
+
+    <div class="emoji">🥹💗🌷</div>
+
+    <h1>For My Favourite Girl!</h1>
+
+    <p>
+        If I could send you one thing right now...
+    </p>
+
+    <p>
+        It would be a bouquet of flowers,
+        a thousand kisses and the biggest smile! 💐
+    </p>
+
+    <div class="line"></div>
+
+    <h2>And Finallyyyy...</h2>
+
+    <div class="final-love">
+        I LOVEEE YOUUU! ❤️
+    </div>
+
+    <p>
+        More than all these little words can sayyy!
+    </p>
+
+    <p>
+        You're my favourite hello,
+        my favourite goodnight,
+        and my favourite personnn! 🧸
+    </p>
+
+    <div class="big">💋💋💋</div>
+
+    <h1>Sorriieee, My Loveee!</h1>
+
+    <p class="highlight">
+        Now give me that pretty smileee! 🥺💕
+    </p>
+
+    <div class="line"></div>
+
+    <p>
+        Made with lots and lots of love! 🎀
+    </p>
+
+    <button class="btn" onclick="nextPage(1)">
+        Read againnn ↻
+    </button>
+
+    <div class="page-number">06 / 06</div>
+</div>
+</section>
+
+
+<script>
+
+// PAGE SWITCHING
+
+function nextPage(number) {
+
+    document.querySelectorAll('.page').forEach(page => {
+        page.classList.remove('active');
+    });
+
+    document.getElementById('page' + number)
+        .classList.add('active');
+
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+}
+
+
+// FLOATING HEARTS
+
+const emojis = [
+    '💗','💕','🌸','❤️','🦋',
+    '✨','💖','🌷','💞','🎀'
+];
+
+function createHeart() {
+
+    const heart = document.createElement('div');
+
+    heart.className = 'heart';
+
+    heart.textContent =
+        emojis[Math.floor(Math.random() * emojis.length)];
+
+    heart.style.left = Math.random() * 100 + 'vw';
+
+    heart.style.fontSize =
+        (14 + Math.random() * 18) + 'px';
+
+    heart.style.animationDuration =
+        (5 + Math.random() * 5) + 's';
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, 600);
+
+</script>
+
+</body>
+</html>
